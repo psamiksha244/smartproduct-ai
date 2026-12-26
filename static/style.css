@@ -1,0 +1,20 @@
+:root{--bg:#eef7f6;--card:#fff;--text:#102a43}
+body.dark{--bg:#0b1724;--card:#152a40;--text:#e6f4f1}
+body{margin:0;font-family:system-ui,sans-serif;background:var(--bg);color:var(--text)}
+.app{display:flex;min-height:100vh}
+aside{width:200px;background:#102a43;color:#fff;padding:16px}
+aside button{display:block;width:100%;text-align:left;background:none;color:#fff;border:0;padding:11px;border-radius:8px;font:inherit;cursor:pointer}
+aside button.on{background:#0f9d8a}
+main{flex:1;max-width:900px;padding:24px}
+.card,.hero{background:var(--card);color:var(--text);border-radius:16px;padding:20px;margin-bottom:14px}
+.hero{background:linear-gradient(135deg,#102a43,#0f9d8a);color:#fff}
+.best{border:3px solid #ffb000}
+textarea,input:not([type=radio],[type=checkbox],[type=range]){display:block;box-sizing:border-box;width:100%;padding:10px;margin-bottom:12px;border-radius:8px;border:1px solid #bcccdc;font:inherit}
+.chips label{display:inline-block;border:1px solid #0f9d8a;border-radius:20px;padding:8px 14px;margin:4px;cursor:pointer}
+.chips label:has(:checked){background:#0f9d8a;color:#fff}
+.main,#tabs button{background:#ffb000;color:#102a43;border:0;border-radius:8px;padding:10px 16px;margin:6px 4px;font-weight:bold;cursor:pointer}
+#tabs button{background:var(--card);color:var(--text)}#tabs button.on{background:#0f9d8a;color:#fff}
+input[type=range],meter{width:100%}
+.login{display:grid;place-items:center;min-height:100vh;background:linear-gradient(135deg,#102a43,#0f9d8a)}
+@media(max-width:650px){.app{display:block}aside{width:auto}aside button{display:inline-block;width:auto}main{padding:14px}}
+@media print{aside,#tabs,button{display:none}.card{break-inside:avoid}}

@@ -1,0 +1,17 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SmartProduct AI</title><link rel="stylesheet" href="/static/style.css">
+<body class="app">
+<aside><h2>💡 SmartProduct</h2>
+<button data-go="home">🏠 Home</button><button data-go="new">➕ New problem</button><button data-go="projects">📁 My projects</button><button data-go="help">❓ Help</button><button id="theme">🌙 Light / Dark</button><button onclick="location.href='/logout'">🚪 Log out</button></aside>
+<main>
+<section id="home"><div class="hero"><h1>Welcome, {{ user }}</h1><p>Choose the right technology, not the most technology.</p><button class="main" data-go="new">Solve a new problem</button></div><div class="card"><h2 id="count">0 projects</h2></div></section>
+<section id="new"><h1>New problem</h1><form id="form" class="card">
+<h3>What’s the problem?</h3><textarea name="problem" rows="3" minlength="10" maxlength="1000" required placeholder="I forget to drink water while studying"></textarea>
+<h3>Who is it for?</h3><div class="chips" data-type="radio" data-name="who">Student,Elderly,Worker,Family,Other</div>
+<h3>Budget?</h3><div class="chips" data-type="radio" data-name="budget">Under ₹500,₹500–2000,Above ₹2000</div>
+<h3>What matters most? (up to 2)</h3><div class="chips" data-type="checkbox" data-name="priority">cost,ease,access,eco,privacy</div>
+<details><summary>Add more details (optional)</summary><textarea name="details" maxlength="2000" placeholder="Current situation, difficulties, accessibility needs"></textarea></details>
+<button class="main" id="go">Get ideas</button></form></section>
+<section id="projects"><h1>My projects</h1><div id="list"></div></section>
+<section id="help"><h1>Help</h1><div class="card">1. Add a problem.<br>2. Read the Ideas.<br>3. Compare them.<br>4. Decide using the sliders.<br>5. Record feedback in Research.<br>6. Save the Report as PDF.</div></section>
+<section id="project"><h1 id="title"></h1><div id="tabs"></div><div id="view"></div></section>
+</main><script src="/static/app.js"></script></body>
